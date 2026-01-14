@@ -1,0 +1,41 @@
+.profile-card {
+    background-color:#ffffff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0, 0, 0, 0.1);
+width:500px;
+text-align:left;
+transition: 0.5s linear;
+}
+
+body {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-top: 30vh;
+}
+
+h4 {
+color:#333;
+text-align:center;
+border-bottom:2px solid #51555a;
+margin-bottom:20px;
+font-size:1.5em;
+padding-bottom:10px;
+}
+
+.kembali {
+    text-decoration: none;
+     display:inline-block;
+background-color:#000000;
+color:rgb(255, 253, 253);
+padding:10px 20px;
+border-radius:15px;
+margin-top:10px;
+transition: 0.5s linear;
+}
+
+.kembali:hover {
+    background-color: rgb(197, 197, 197);
+    color: rgb(92, 92, 92);
+}

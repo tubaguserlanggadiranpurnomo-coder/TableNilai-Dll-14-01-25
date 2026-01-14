@@ -1,0 +1,27 @@
+.materi-card {
+       background-color:#ffffff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0, 0, 0, 0.1);
+width:700px;
+text-align:left;
+transition: 0.5s linear;
+font-size: 30px;
+margin-left: 65vh;
+}
+
+.kembali2 {
+     text-decoration: none;
+     display:inline-block;
+background-color:#000000;
+color:rgb(255, 253, 253);
+padding:10px 20px;
+border-radius:15px;
+margin-top:10px;
+transition: 0.5s linear;
+}
+
+.kembali2:hover {
+     background-color: rgb(197, 197, 197);
+    color: rgb(92, 92, 92);
+}
